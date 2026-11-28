@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - DailyMate</title>
+  <meta name="description" content="Privacy Policy and Disclosures for DailyMate, an offline-first personal finance and household management app.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22 width=%22100%22 height=%22100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+  <style>
+    :root {
+      --primary: #0284C7;
+      --primary-dark: #0369A1;
+      --primary-light: #E0F2FE;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --text-muted: #475569;
+      --border: #E2E8F0;
+      --success: #10B981;
+      --card-radius: 14px;
+      --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F172A;
+        --surface: #1E293B;
+        --text: #F8FAFC;
+        --text-muted: #94A3B8;
+        --border: #334155;
+        --primary-light: rgba(2, 132, 199, 0.15);
+      }
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--card-radius);
+      padding: 28px 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .badge.offline {
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--success);
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    .app-meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 8px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .app-meta strong {
+      color: var(--text);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--card-radius);
+      padding: 24px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .card-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--primary-light);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    h2 {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+    p {
+      color: var(--text-muted);
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+    p:last-child {
+      margin-bottom: 0;
+    }
+    ul {
+      list-style-type: disc;
+      padding-left: 24px;
+      color: var(--text-muted);
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    strong {
+      color: var(--text);
+    }
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+      padding: 32px 16px 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge-row">
+        <span class="badge offline">🛡️ 100% Offline-First</span>
+        <span class="badge">Google Play Compliant</span>
+        <span class="badge">Android & iOS</span>
+      </div>
+      <h1>DailyMate Privacy Policy & Disclosures</h1>
+      <p class="subtitle">Effective Date: November 28, 2026 &bull; Version 1.0.0</p>
+      <div class="app-meta">
+        <div><strong>Application:</strong> DailyMate</div>
+        <div><strong>Package ID:</strong> com.dailymate.app</div>
+        <div><strong>Developer:</strong> DailyMate Team</div>
+        <div><strong>Contact:</strong> <a href="mailto:ankitnasit66@gmail.com">ankitnasit66@gmail.com</a></div>
+      </div>
+    </header>
+
+    <!-- Section 1 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-icon">💾</div>
+        <h2>1. 100% Offline-First Data Architecture</h2>
+      </div>
+      <p>
+        <strong>DailyMate</strong> is built from the ground up as a private, offline-first personal finance and household management utility.
+      </p>
+      <p>
+        All your personal and financial data—including your expenses, budget targets, category configurations, shopping checklists, pantry inventory, recurring rules, split bills, and personal notes—is stored <strong>strictly on your device in a sandboxed SQLite database</strong>.
+      </p>
+      <p>
+        <strong>We do not operate a remote central database server to collect, aggregate, sell, or store your personal financial data.</strong> Your App Lock PIN hash and purchase state are protected by hardware-backed security modules (Android Keystore / iOS Keychain).
+      </p>
+    </div>
+
+    <!-- Section 2 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-icon">🎙️</div>
+        <h2>2. Microphone & Speech Recognition</h2>
+      </div>
+      <p>
+        Microphone access (<code>RECORD_AUDIO</code>) is requested exclusively when you voluntarily tap the <strong>Voice Quick-Add</strong> microphone button to transcribe expenses or shopping checklist items in your selected language (English, Hindi, Gujarati, etc.).
+      </p>
+      <ul>
+        <li>Audio transcription is processed via your operating system's built-in speech recognition framework.</li>
+        <li><strong>No voice recordings or audio streams are permanently stored, archived, or shared</strong> with any third-party external server.</li>
+      </ul>
+    </div>
+
+    <!-- Section 3 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-icon">📸</div>
+        <h2>3. Camera & Photos (Receipt OCR)</h2>
+      </div>
+      <p>
+        When you choose to scan paper bills or grocery receipts:
+      </p>
+      <ul>
+        <li>Camera and Photo Library permissions are used solely to capture images of physical paper receipts and utility bills.</li>
+        <li>Optical Character Recognition (OCR) is performed <strong>100% on your device</strong> using local machine learning modules (Google ML Kit on Android / Apple Vision on iOS).</li>
+        <li>No receipt photos or bill images are uploaded to any cloud server.</li>
+      </ul>
+    </div>
+
+    <!-- Section 4 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-icon">🔔</div>
+        <h2>4. Local Notifications & Reminders</h2>
+      </div>
+      <p>
+        DailyMate utilizes local Android and iOS notification schedulers (<code>POST_NOTIFICATIONS</code> and <code>SCHEDULE_EXACT_ALARM</code>) to deliver scheduled bill due alarms, morning expense digests, and evening check-ins.
+      </p>
+      <p>
+        All notifications are scheduled and triggered completely offline by your operating system. We do not maintain any remote push notification tracking servers.
+      </p>
+    </div>
+
+    <!-- Section 5 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-icon">📢</div>
+        <h2>5. Advertising & In-App Purchases</h2>
+      </div>
+      <p>
+        To keep DailyMate free and accessible, non-intrusive banner ads and optional rewarded video ads are integrated via <strong>Google AdMob (Google LLC)</strong>.
+      </p>
+      <ul>
+        <li>Google AdMob may collect and process pseudonymous identifiers (such as the Google Advertising ID / IDFA) and standard diagnostic telemetry in accordance with Google's Advertising Policies and user consent preferences (UMP).</li>
+        <li>You can review Google's Privacy Policy at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.</li>
+        <li>In-App Purchases for DailyMate Pro are securely processed through <strong>Google Play In-App Billing</strong> (Android) or <strong>Apple In-App Purchases</strong> (iOS). DailyMate never sees, handles, or stores your credit card or bank account details.</li>
+      </ul>
+    </div>
+
+    <!-- Section 6 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-icon">🗑️</div>
+        <h2>6. Data Deletion, Export & User Control</h2>
+      </div>
+      <p>
+        You have complete ownership and control over your data at all times:
+      </p>
+      <ul>
+        <li><strong>Full Data Export:</strong> You can export complete, human-readable JSON backup files or CSV reports of your transactions anytime from App Settings.</li>
+        <li><strong>Instant Data Deletion:</strong> Because all data resides locally on your device, clearing the app storage via your device's <em>Settings &rarr; Apps &rarr; DailyMate &rarr; Clear Data</em> or uninstalling the application instantly and irreversibly purges 100% of your records, databases, and saved keys. There is no server data to retain.</li>
+      </ul>
+    </div>
+
+    <!-- Section 7 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-icon">👶</div>
+        <h2>7. Children's Privacy</h2>
+      </div>
+      <p>
+        DailyMate is not directed to individuals under the age of 13. We do not knowingly solicit or collect personal identifiable information from children.
+      </p>
+    </div>
+
+    <!-- Section 8 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-icon">🔄</div>
+        <h2>8. Changes to This Privacy Policy</h2>
+      </div>
+      <p>
+        We may update our Privacy Policy periodically. Any updates will be published directly on this page and reflected in the "Privacy Policy & Disclosures" screen inside the DailyMate mobile application.
+      </p>
+    </div>
+
+    <!-- Section 9 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-icon">📬</div>
+        <h2>9. Contact Us</h2>
+      </div>
+      <p>
+        If you have any questions, concerns, or inquiries regarding this Privacy Policy or data privacy in DailyMate, please contact us at:
+      </p>
+      <p>
+        <strong>Email:</strong> <a href="mailto:ankitnasit66@gmail.com">ankitnasit66@gmail.com</a>
+      </p>
+    </div>
+
+    <footer>
+      &copy; 2026 DailyMate. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
